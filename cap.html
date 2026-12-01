@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AccessLens NZ cap test page</title>
+  </head>
+  <body>
+    <h1>Cap test page</h1>
+    <p>This page has 60 pictures with no description. It tests the limit of 50 stored elements.</p>
+    <div id="pics"></div>
+    <script>
+      // Adds 60 small pictures with no alt text.
+      var box = document.getElementById('pics');
+      for (var i = 0; i < 60; i++) {
+        var img = document.createElement('img');
+        img.src = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+        img.width = 20;
+        img.height = 20;
+        box.appendChild(img);
+      }
+    </script>
+  </body>
+</html>
