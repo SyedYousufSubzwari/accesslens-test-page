@@ -1,0 +1,30 @@
+<!doctype html>
+<!-- No lang attribute on purpose. That is a planted problem (html-has-lang). -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AccessLens NZ test page</title>
+  </head>
+  <body>
+    <h1>AccessLens NZ test page</h1>
+    <p>This page has planted accessibility problems, so we can check that scores repeat.</p>
+
+    <!-- Planted problem: pictures with no alt text (image-alt) -->
+    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="40" height="40" />
+    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="40" height="40" />
+    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="40" height="40" />
+
+    <!-- Planted problem: form boxes with no label (label) -->
+    <p><input type="text" /> <input type="email" /></p>
+
+    <!-- Planted problem: low contrast text (color-contrast) -->
+    <p style="color: #aaaaaa; background: #ffffff">Light grey text on white. Hard to read.</p>
+
+    <!-- Planted problem: a link with no name (link-name) -->
+    <p><a href="https://example.com/" style="display: inline-block; width: 40px; height: 20px; background: #333333"></a></p>
+
+    <!-- Planted problem: a button with no name (button-name) -->
+    <p><button style="width: 60px; height: 30px"></button></p>
+  </body>
+</html>
